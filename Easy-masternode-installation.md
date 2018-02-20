@@ -10,9 +10,9 @@
 
 ```wget https://raw.githubusercontent.com/Bitcoinlightning/tools/master/install.sh```
 
-```chmod +x update.sh```
+```chmod +x install.sh```
 
-```./update.sh```
+```./install.sh```
 
 3. Take a cup of coffee and wait for latest informations to display
 4. You can close your VPS window
