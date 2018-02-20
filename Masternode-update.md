@@ -11,6 +11,6 @@ then
 
 ```wget https://raw.githubusercontent.com/Bitcoinlightning/tools/master/update.sh```
 
-chmod +x update.sh
+```chmod +x update.sh```
 
-./update.sh
+```./update.sh```
