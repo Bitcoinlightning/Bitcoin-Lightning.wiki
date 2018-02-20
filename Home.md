@@ -3,6 +3,6 @@
 
 
 ***
-## [Install your new linux masternode](https://github.com/Bitcoinlightning/Bitcoin-Lightning/wiki/Masternode-update)
+## [Install your new linux masternode](https://github.com/Bitcoinlightning/Bitcoin-Lightning/wiki/Easy-masternode-installation)
 
 ## [Update your linux masternode wallet to v1.1.0.0](https://github.com/Bitcoinlightning/Bitcoin-Lightning/wiki/Masternode-update)
