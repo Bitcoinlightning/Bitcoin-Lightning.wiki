@@ -5,4 +5,4 @@ Welcome to the Bitcoin-Lightning wiki!
 
 ***
 
-## [Update your masternode before the fork!](https://github.com/Bitcoinlightning/Bitcoin-Lightning/wiki/Masternode-update)
+## [Update your masternode to v1.1.0.0](https://github.com/Bitcoinlightning/Bitcoin-Lightning/wiki/Masternode-update)
