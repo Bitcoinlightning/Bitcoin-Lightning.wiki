@@ -1,5 +1,3 @@
-Welcome to the Bitcoin-Lightning wiki!
-
 # Masternode Setup Guides
 
 
