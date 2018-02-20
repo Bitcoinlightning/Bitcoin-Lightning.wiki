@@ -5,4 +5,4 @@ Welcome to the Bitcoin-Lightning wiki!
 
 ***
 
-[## Update your masternode before the fork!](hekk)
+##[Update your masternode before the fork!](hekk)
