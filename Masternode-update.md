@@ -6,7 +6,7 @@ This update is mandatory before block 60100
 
 ***
 
-##Steps
+## Steps
 
 1. Log into your VPS
 2. Type these lines
@@ -16,5 +16,6 @@ This update is mandatory before block 60100
 ```chmod +x update.sh```
 
 ```./update.sh```
+
 3. Take a cup of coffee and wait for latest informations to display
 4. You can close your VPS window
