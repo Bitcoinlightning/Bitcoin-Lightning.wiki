@@ -1,8 +1,7 @@
-Welcome to the Bitcoin-Lightning wiki!
+# Masternode Update 
 
-# Masternode Setup Guides
 
+This update is mandatory before block 60100
 
 ***
 
-[## Update your masternode before the fork!](hekk)
